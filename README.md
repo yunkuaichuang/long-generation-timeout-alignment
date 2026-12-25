@@ -17,3 +17,7 @@ A generation takes 90s: measure it, set proxy/fetch/backend timeouts above it wi
 ## License
 
 Apache-2.0 — see [LICENSE](LICENSE).
+
+---
+
+Part of the open skill library maintained at [yunkuaichuang.com](https://yunkuaichuang.com?utm_source=github&utm_medium=readme&utm_campaign=long-generation-timeout-alignment).
